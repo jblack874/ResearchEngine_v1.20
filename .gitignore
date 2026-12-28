@@ -1,0 +1,16 @@
+# Explicitly allow public-safe paths only. New paths require a deliberate review.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CONTRIBUTING.md
+!/provenance.json
+!/.github/
+/.github/*
+!/.github/pull_request_template.md
+!/dev/
+/dev/*
+!/dev/DEV-B01/
+/dev/DEV-B01/*
+!/dev/DEV-B01/RE120_DEV_B01.py
+# Do not override ignored files to publish secrets, private data, host records or archives.

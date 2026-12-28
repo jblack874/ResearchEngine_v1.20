@@ -1,0 +1,11 @@
+{
+  "scope": "development source baseline only",
+  "files": [
+    {
+      "path": "dev/DEV-B01/RE120_DEV_B01.py",
+      "bytes": 1457,
+      "sha256": "93a04c300f6ce1a34bc5d3ac1240b85f28bfa39622b1b632b0249d37cf1a6173"
+    }
+  ],
+  "operational_qualification": "not established"
+}
